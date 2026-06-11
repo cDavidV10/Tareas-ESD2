@@ -13,6 +13,6 @@ de la Universidad de El Salvador
 
 ---
 
-#### Desarrolador
+#### Desarrollador
 
 - Br. Carlos David Vasquez Rivas
